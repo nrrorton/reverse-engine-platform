@@ -93,15 +93,15 @@ between responsibilities.
 
 The long term roadmap includes support for:
 + Executable parsing [x]
-+ Function discovery
-+ Disassembly browsing
++ Function discovery [x]
++ Disassembly browsing [x]
 + Import and export analysis [x]
 + String extraction [x]
 + Cross-reference navigation
 + Control flow graph visualization 
 + Call graph exploration
 + Semantic function search
-+ AI-assisted function explanations 
++ AI-assisted function explanations [x]
 + Project persistence
 + Analyst annotations
 
@@ -130,33 +130,3 @@ Topics explored throughout development will include:
 Project documentation will evolve alongside the implementation to explain the concepts, tradeoffs, and architectural
 decisions encountered throughout development.
 
-
-## Current Status
-
-Beyond the planning stage and now currently in prodution.
-
-### Current Analysis Capabilities
-
-Platform currently supports:
-- PE executable parsing
-- Executable metadata extraction
-- Section metadata extraction
-- Section entropy calculation
-- Printable string extraction
-- Imported API extraction
-- Windows API capability classification (very limited currently)
-
-## Roadmap
-
-Future analysis capabilities:
-- Function discovery
-- Disassembly integration
-- Control flow graph generation
-- Import and string correlation
-- Suspicious behavior heuristics
-- AI-
-
-
-## License
-
-License information will be added as the project matures. 
