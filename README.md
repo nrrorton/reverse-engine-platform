@@ -7,14 +7,14 @@
 ## Overview
 
 Reverse Engineering Platform is an educational and professional software engineering project that explores
-the intersection of binary analysis, reverse engineering, and modern large language models (LLMs).
+the intersection of binary analysis, reverse engineering, and LLMs.
 
 The objective is not to build an AI that magically reverse engineers software. Instead, the platform is
 designed to augment the capabilities of software engineers and security researchers by making compiled binaries
 easier to explore and understand.
 
 The system combines traditional static analysis techniques with AI-assisted explanations that are grounded in 
-verifiable analysis results rather than speculation. By treating AI as an assistance rather than an authority,
+verifiable analysis results rather than speculation. By treating AI as an assistant rather than an authority,
 the project aims to produce explanations that are useful, transparent, and technically defensible.
 
 
