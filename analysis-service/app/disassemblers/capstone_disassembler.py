@@ -1,5 +1,5 @@
 from capstone import (
-    Cs, CS_ARCH_X86, CS_MODE_64, CS_GRP_CALL, CS_GRP_JUMP
+    Cs, CS_ARCH_X86, CS_MODE_64, CS_MODE_32, CS_GRP_CALL, CS_GRP_JUMP
 )
 from capstone.x86 import X86_OP_IMM
 
@@ -9,8 +9,18 @@ from app.models.instruction_data import InstructionData, CallType
 
 class CapstoneDisassembler:
 
-    def __init__(self):
-        self.disassembler = Cs(CS_ARCH_X86, CS_MODE_64)
+    def __init__(self, architecture: str = 'x86-64'):
+
+        if architecture == 'MACHINE_TYPES.I386':
+            mode = CS_MODE_32
+
+        elif architecture in ('MACHINE_TYPES.AMD64', 'x86-64'):
+            mode = CS_MODE_64
+
+        else:
+            raise ValueError(f'Unsupported architecture: {architecture}')
+
+        self.disassembler = Cs(CS_ARCH_X86, mode)
         self.disassembler.detail = True
 
 

@@ -13,9 +13,6 @@ class FunctionAnalyzer:
 
     TERMINATORS = {'ret', 'jmp'}
 
-    def __init__(self):
-        self.disassembler = CapstoneDisassembler()
-
     def analyze(
             self, file_path: Path, pe_result: PEAnalysisResult
     ) -> list[FunctionData]:
@@ -23,6 +20,10 @@ class FunctionAnalyzer:
         self.functions = []
         self.visited = set()
         self.next_id = 1
+
+        self.disassembler = CapstoneDisassembler(
+            pe_result.executable.architecture
+        )
 
         entry_rva = pe_result.executable.entry_point_rva
 
